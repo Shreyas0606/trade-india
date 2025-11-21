@@ -1,0 +1,150 @@
+/* --- Footer Container --- */
+.footer2-container {
+    background-color: #313d46; /* Dark background color */
+    color: #cccccc;
+    font-family: Arial, sans-serif;
+    padding: 30px 40px 10px 40px;
+    position: relative;
+    max-width: 100%;
+    margin: 0 auto;
+}
+
+/* --- 1. Main Links Grid --- */
+.footer-links-grid {
+    display: flex;
+    justify-content: space-between;
+    gap: 20px;
+    padding-bottom: 30px;
+}
+
+@media (max-width: 1100px) {
+    .footer-links-grid {
+        flex-wrap: wrap;
+        justify-content: flex-start;
+    }
+    .footer-column {
+        min-width: 150px;
+        margin-bottom: 20px;
+    }
+}
+
+.footer-column {
+    flex-grow: 1;
+    min-width: 120px;
+}
+
+.footer-column-title {
+    font-size: 16px;
+    font-weight: 700;
+    color: #ffffff; /* White title text */
+    margin-bottom: 15px;
+    white-space: nowrap;
+}
+
+.footer-link-list {
+    list-style: none;
+    padding: 0;
+    margin: 0;
+}
+
+.footer-list-item {
+    margin-bottom: 8px;
+}
+
+.footer-link {
+    text-decoration: none;
+    color: #cccccc;
+    font-size: 13px;
+    transition: color 0.2s;
+}
+
+.footer-link:hover {
+    color: #ffffff;
+}
+
+/* --- 2. Divider --- */
+.footer-divider {
+    border: 0;
+    height: 1px;
+    background-color: #4a5763; /* Darker line for separator */
+    margin: 20px 0;
+}
+
+/* --- 3. Bottom Navigation Bar --- */
+.footer-bottom-nav {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    font-size: 13px;
+    padding-bottom: 20px;
+}
+
+@media (max-width: 900px) {
+    .footer-bottom-nav {
+        flex-direction: column;
+        align-items: flex-start;
+        gap: 15px;
+    }
+}
+
+.footer-countries, .footer-policy-links {
+    display: flex;
+    flex-wrap: wrap;
+    align-items: center;
+    gap: 5px; /* Spacing between links and separators */
+}
+
+.country-link, .policy-link {
+    text-decoration: none;
+    color: #cccccc;
+    transition: color 0.2s;
+}
+
+.country-link:hover, .policy-link:hover {
+    color: #ffffff;
+}
+
+.country-link.highlight {
+    font-weight: 700;
+    color: #ff9900; /* Highlight color for "Other Countries" */
+}
+
+.separator {
+    color: #6a7985;
+    margin: 0 5px;
+}
+
+/* --- Fixed Quote Button Styling (to match the image) --- */
+.fixed-quote-btn-footer {
+    position: absolute;
+    bottom: 0; 
+    right: 40px; 
+    background-color: #337ab7; /* Blue button color */
+    color: white;
+    font-weight: 600;
+    padding: 10px 20px;
+    border: none;
+    border-radius: 6px;
+    cursor: pointer;
+    box-shadow: 0 4px 8px rgba(0, 0, 0, 0.2);
+    transform: translateY(-50%); /* Lift it off the bottom edge */
+}
+
+@media (max-width: 900px) {
+    .fixed-quote-btn-footer {
+        position: static;
+        margin-top: 15px;
+        transform: none;
+        width: 100%;
+    }
+}
+
+
+/* --- 4. Copyright --- */
+.footer-copyright {
+    text-align: center;
+    font-size: 12px;
+    color: #888;
+    padding: 20px 0 10px 0;
+    border-top: 1px solid #4a5763;
+}

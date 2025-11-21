@@ -1,0 +1,157 @@
+/* ------------------------------------------ */
+/*         Container and Section Title         */
+/* ------------------------------------------ */
+
+.air-cleaning-container {
+    max-width: 1400px;
+    margin: 40px auto;
+    padding: 20px;
+    font-family: "Poppins", sans-serif;
+}
+
+.air-cleaning-title {
+    font-size: 28px;
+    font-weight: 700;
+    color: #1d2b3a;
+    margin-bottom: 25px;
+    letter-spacing: 0.5px;
+}
+
+
+/* ------------------------------------------ */
+/*        Horizontal Scroll Wrapper           */
+/* ------------------------------------------ */
+
+.category-list-wrapper {
+    display: flex;
+    overflow-x: auto;
+    gap: 18px;
+    padding-bottom: 10px;
+    scroll-behavior: smooth;
+    white-space: nowrap;
+}
+
+/* Hide scrollbar */
+.category-list-wrapper::-webkit-scrollbar {
+    display: none;
+}
+.category-list-wrapper {
+    scrollbar-width: none;
+    -ms-overflow-style: none;
+}
+
+
+/* ------------------------------------------ */
+/*            Category Card Design            */
+/* ------------------------------------------ */
+
+.category-card {
+    display: inline-block;
+    width: 210px;
+    flex-shrink: 0;
+    background: #ffffff;
+    border-radius: 14px;
+    overflow: hidden;
+    padding-bottom: 18px;
+    border: 1px solid #e6e6e6;
+
+    /* Modern shadow */
+    box-shadow: 0 4px 20px rgba(0, 0, 0, 0.06);
+
+    transition: all 0.35s ease;
+    cursor: pointer;
+}
+
+.category-card:hover {
+    transform: translateY(-6px);
+    box-shadow: 0 12px 28px rgba(0, 0, 0, 0.12);
+}
+
+
+/* ------------------------------------------ */
+/*                Image Wrapper               */
+/* ------------------------------------------ */
+
+.category-image-wrapper {
+    height: 150px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    padding: 12px;
+    background: #f9fafb;
+    border-bottom: 1px solid #f0f0f0;
+}
+
+.category-image {
+    max-width: 100%;
+    max-height: 100%;
+    object-fit: contain;
+}
+
+
+/* ------------------------------------------ */
+/*                Card Title                  */
+/* ------------------------------------------ */
+
+.category-card-title {
+    font-size: 17px;
+    font-weight: 700;
+    color: #1d2b3a;
+    padding: 12px 15px;
+    margin: 0;
+    border-bottom: 1px solid #f1f1f1;
+}
+
+
+/* ------------------------------------------ */
+/*          Sub Category List                 */
+/* ------------------------------------------ */
+
+.sub-category-list {
+    padding: 10px 15px;
+}
+
+.sub-category-item {
+    font-size: 14px;
+    color: #555;
+    padding: 6px 0;
+    border-bottom: 1px solid #f5f5f5;
+    transition: color 0.25s ease, padding-left 0.25s ease;
+}
+
+.sub-category-item:last-child {
+    border-bottom: none;
+}
+
+.sub-category-item:hover {
+    color: #007bff;
+    padding-left: 5px;
+}
+
+
+/* ------------------------------------------ */
+/*           Instant Quote Button             */
+/* ------------------------------------------ */
+
+.instant-quote-btn {
+    background: linear-gradient(135deg, #2c88b3, #1e5a7b);
+    color: #fff;
+    font-weight: 600;
+    padding: 14px 20px;
+    border: none;
+    border-radius: 8px;
+    cursor: pointer;
+    margin: 18px auto 0;
+    width: calc(100% - 30px);
+    display: block;
+
+    /* Soft shadow */
+    box-shadow: 0 4px 14px rgba(0, 0, 0, 0.18);
+    transition: all 0.3s ease;
+}
+
+.instant-quote-btn:hover {
+    background: linear-gradient(135deg, #1e5a7b, #17465e);
+    transform: translateY(-3px);
+    box-shadow: 0 6px 18px rgba(0, 0, 0, 0.22);
+}

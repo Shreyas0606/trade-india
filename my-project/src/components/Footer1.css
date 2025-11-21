@@ -1,0 +1,152 @@
+/* --- Footer Container --- */
+.footer1-container {
+    background-color: #ffffff; /* White background */
+    margin: 30px auto;
+    padding: 20px;
+    max-width: 1400px;
+    border-radius: 8px;
+    box-shadow: 0 2px 8px rgba(0, 0, 0, 0.1);
+}
+
+.footer1-content-wrapper {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 10px 0;
+}
+
+@media (max-width: 768px) {
+    .footer1-content-wrapper {
+        flex-direction: column;
+        gap: 20px;
+    }
+}
+
+/* --- Left Section: Logos --- */
+.footer-logos {
+    display: flex;
+    align-items: center;
+    gap: 20px;
+}
+
+/* TradeIndia Logo Styling */
+.tradeindia-logo-box {
+    display: flex;
+    align-items: flex-end;
+    font-size: 24px;
+    font-weight: 700;
+    line-height: 1;
+    position: relative;
+    padding-right: 5px;
+}
+
+.tradeindia-text {
+    display: inline-block;
+}
+
+.tradeindia-trade {
+    color: #cc0000; /* Red */
+}
+
+.tradeindia-india {
+    color: #ff9900; /* Orange/Yellow */
+}
+
+.tradeindia-r {
+    position: absolute;
+    top: -5px;
+    right: 0;
+    font-size: 10px;
+    line-height: 1;
+}
+
+/* Google Partner Logo Styling */
+.google-partner-box {
+    border: 1px solid #e0e0e0;
+    padding: 5px 10px;
+    border-radius: 4px;
+    display: flex;
+    flex-direction: column;
+    font-size: 14px;
+    line-height: 1.1;
+    box-shadow: 0 1px 3px rgba(0, 0, 0, 0.05);
+}
+
+.google-partner-google {
+    font-weight: 700;
+    color: #4285f4; /* Blue */
+}
+
+.google-partner-partner {
+    font-weight: 500;
+    color: #666;
+}
+
+
+/* --- Right Section: Social Links and Contact Button --- */
+.footer-right-section {
+    display: flex;
+    align-items: center;
+    gap: 20px;
+}
+
+@media (max-width: 768px) {
+    .footer-right-section {
+        flex-wrap: wrap;
+        justify-content: center;
+    }
+}
+
+.follow-us-text {
+    font-size: 16px;
+    color: #555;
+    font-weight: 500;
+}
+
+.social-links {
+    display: flex;
+    gap: 15px;
+}
+
+.social-icon-wrapper {
+    text-decoration: none;
+    width: 30px;
+    height: 30px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    color: #888;
+    transition: color 0.2s;
+}
+
+.social-icon-wrapper:hover {
+    color: #0d47a1; /* Hover color */
+}
+
+.social-icon {
+    font-family: Arial, sans-serif; /* Fallback for placeholder text */
+    font-size: 18px;
+    font-weight: 600;
+}
+
+.contact-us-button {
+    background-color: #337ab7; /* Blue button color */
+    color: white;
+    font-weight: 600;
+    padding: 10px 20px;
+    border: none;
+    border-radius: 6px;
+    cursor: pointer;
+    display: flex;
+    align-items: center;
+    gap: 8px;
+    transition: background-color 0.2s;
+}
+
+.contact-us-button:hover {
+    background-color: #286090;
+}
+
+.arrow-icon {
+    font-size: 16px;
+}

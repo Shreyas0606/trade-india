@@ -1,0 +1,176 @@
+/* --------------------------------------------- */
+/*           Container and Section Title         */
+/* --------------------------------------------- */
+.featured-products-container {
+    max-width: 1400px;
+    margin: 40px auto;
+    padding: 0 20px;
+    font-family: "Poppins", sans-serif;
+}
+
+.products-title {
+    font-size: 28px;
+    font-weight: 700;
+    color: #0d47a1;
+    margin-bottom: 25px;
+    letter-spacing: 0.5px;
+}
+
+
+/* --------------------------------------------- */
+/*                 Products Grid                 */
+/* --------------------------------------------- */
+.products-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+    gap: 24px;
+}
+
+
+/* --------------------------------------------- */
+/*                Product Card                   */
+/* --------------------------------------------- */
+.product-card {
+    background: #ffffff;
+    border-radius: 14px;
+    overflow: hidden;
+    display: flex;
+    flex-direction: column;
+
+    /* Modern shadow */
+    border: 1px solid #e7e7e7;
+    box-shadow: 0 4px 18px rgba(0, 0, 0, 0.06);
+
+    transition: all 0.35s ease;
+    cursor: pointer;
+}
+
+.product-card:hover {
+    transform: translateY(-8px);
+    box-shadow: 0 14px 28px rgba(0, 0, 0, 0.14);
+}
+
+
+/* --------------------------------------------- */
+/*              Image Section                    */
+/* --------------------------------------------- */
+.product-image-wrapper {
+    height: 200px;
+    background: #f9fbff;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    padding: 15px;
+    border-bottom: 1px solid #f0f0f0;
+}
+
+.product-image {
+    max-width: 100%;
+    max-height: 100%;
+    object-fit: contain;
+}
+
+
+/* --------------------------------------------- */
+/*                Product Text                   */
+/* --------------------------------------------- */
+.product-details {
+    padding: 16px;
+    flex-grow: 1;
+}
+
+.product-name {
+    font-size: 15px;
+    font-weight: 700;
+    color: #222;
+    margin-bottom: 6px;
+    height: 3em;
+    overflow: hidden;
+}
+
+.product-price {
+    font-size: 16px;
+    font-weight: 800;
+    color: #000;
+    margin-bottom: 4px;
+}
+
+.product-unit {
+    font-size: 13px;
+    color: #777;
+    margin-bottom: 12px;
+}
+
+.product-supplier {
+    font-size: 14px;
+    font-weight: 600;
+    color: #444;
+}
+
+
+/* --------------------------------------------- */
+/*               Action Buttons                  */
+/* --------------------------------------------- */
+.product-actions {
+    padding: 15px;
+    border-top: 1px solid #f3f3f3;
+    margin-top: auto;
+}
+
+
+/* --- Base Button --- */
+.inquiry-button {
+    width: 100%;
+    padding: 12px 18px;
+    border-radius: 8px;
+    font-weight: 700;
+    cursor: pointer;
+    font-size: 14px;
+    border: none;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+
+    transition: all 0.3s ease;
+}
+
+
+/* --- Send Inquiry Button --- */
+.send-inquiry {
+    background: linear-gradient(135deg, #4e9ac6, #39799d);
+    color: #fff;
+    box-shadow: 0 4px 14px rgba(57, 121, 157, 0.25);
+}
+
+.send-inquiry:hover {
+    background: linear-gradient(135deg, #3c7b9a, #2a5d78);
+    transform: translateY(-3px);
+    box-shadow: 0 8px 20px rgba(30, 80, 105, 0.25);
+}
+
+
+/* --- Instant Quote Button --- */
+.instant-quote {
+    background: linear-gradient(135deg, #3498c9, #2979a3);
+    color: white;
+    font-size: 15px;
+    box-shadow: 0 4px 14px rgba(41, 121, 163, 0.25);
+}
+
+.instant-quote:hover {
+    background: linear-gradient(135deg, #256384, #1e5a7b);
+    transform: translateY(-3px);
+    box-shadow: 0 8px 22px rgba(30, 90, 123, 0.28);
+}
+
+
+/* --- Arrow Icon --- */
+.arrow-icon {
+    font-size: 10px;
+    margin-left: 6px;
+    transition: transform 0.3s ease;
+}
+
+.inquiry-button:hover .arrow-icon {
+    transform: translateX(4px);
+}
